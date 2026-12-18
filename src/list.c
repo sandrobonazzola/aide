@@ -15,8 +15,7 @@
  * General Public License for more details.
  *
  * You should have received a copy of the GNU General Public License along
- * with this program; if not, write to the Free Software Foundation, Inc.,
- * 51 Franklin Street, Fifth Floor, Boston, MA 02110-1301 USA.
+ * with this program; if not, see <https://www.gnu.org/licenses/>.
  */
 
 #include <stdlib.h>
@@ -152,7 +151,7 @@ list* list_delete_item(list* item){
   if (item->header->head==item->header->tail) {
     /*
      * Ollaan poistamassa listan ainoaa alkiota.
-     * Tällöin palautetaan NULL
+     * Tï¿½llï¿½in palautetaan NULL
      */
     free(item->header);
     free(item);
@@ -160,11 +159,11 @@ list* list_delete_item(list* item){
   }
   
   /* 
-   * Nyt meillä on listassa ainakin kaksi alkiota 
+   * Nyt meillï¿½ on listassa ainakin kaksi alkiota 
    *  
    */
 
-  /* poistetaan listan viimeistä alkiota */
+  /* poistetaan listan viimeistï¿½ alkiota */
 
   if (item==item->header->tail){
     
@@ -177,7 +176,7 @@ list* list_delete_item(list* item){
   }
 
   /*
-   * Poistetaan listan ensimmäinen alkio.
+   * Poistetaan listan ensimmï¿½inen alkio.
    */  
   if (item==item->header->head) {
     

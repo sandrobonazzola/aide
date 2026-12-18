@@ -1,6 +1,6 @@
 C	[^\r\n\t ]
 
-L	[a-zA-ZöäüßåÖÄÜÅ0-9_%]
+L	[a-zA-Zï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½0-9_%]
 G	[a-zA-Z0-9]
 V	[a-zA-Z_]+[a-zA-Z0-9_]*
 E	[\ ]*"="[\ ]*
@@ -27,8 +27,7 @@ E	[\ ]*"="[\ ]*
  * General Public License for more details.
  *
  * You should have received a copy of the GNU General Public License along
- * with this program; if not, write to the Free Software Foundation, Inc.,
- * 51 Franklin Street, Fifth Floor, Boston, MA 02110-1301 USA.
+ * with this program; if not, see <https://www.gnu.org/licenses/>.
  */
 
 #include "util.h"
